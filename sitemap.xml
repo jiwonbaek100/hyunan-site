@@ -22,4 +22,5 @@ layout: null
   <url><loc>https://hyunan.kr/contact/</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://hyunan.kr/directions/</loc><lastmod>2026-10-28</lastmod></url>
   {% for post in site.posts %}<url><loc>{{ post.url | absolute_url }}</loc><lastmod>{{ post.last_modified_at | default: post.date | date_to_xmlschema }}</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>{% endfor %}
+<url><loc>https://hyunan.kr/property-guide/</loc><lastmod>2026-12-14</lastmod></url><url><loc>https://hyunan.kr/property-guide/tenant/</loc><lastmod>2026-12-14</lastmod></url><url><loc>https://hyunan.kr/property-guide/landlord/</loc><lastmod>2026-12-14</lastmod></url><url><loc>https://hyunan.kr/property-guide/buyer/</loc><lastmod>2026-12-14</lastmod></url><url><loc>https://hyunan.kr/property-guide/seller/</loc><lastmod>2026-12-14</lastmod></url><url><loc>https://hyunan.kr/property-guide/broker/</loc><lastmod>2026-12-14</lastmod></url>
 </urlset>
