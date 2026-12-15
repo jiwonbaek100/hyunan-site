@@ -21,4 +21,9 @@
 <main class="wrap"><h1>{{ page.title }}</h1><p class="lead">{{ page.description }}</p>{% if page.url contains '/property-guide/' and page.url != '/property-guide/' %}{% include property-consult.html placement="top" %}{% endif %}{{ content }}</main>
 {% include firm-footer.html %}
 {% include intake-modal.html %}<script src="/assets/intake.js?v=googleform-bar2" defer></script>  <script src="/assets/section-motion.js" defer></script>
+{% if page.url contains '/property-guide/' %}
+<script>if (new URLSearchParams(location.search).get('review') === '1') {
+  const css = document.createElement('link'); css.rel = 'stylesheet'; css.href = '/assets/property-review.css'; document.head.append(css);
+  const js = document.createElement('script'); js.src = '/assets/property-review.js'; document.body.append(js);
+}</script>{% endif %}
 </body></html>
