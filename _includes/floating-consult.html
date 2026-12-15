@@ -1,0 +1,16 @@
+<link rel="stylesheet" href="/assets/floating-consult.css?v=20261215a">
+<nav class="floating-consult{% if include.intake %}{% unless page.url contains '/property-guide/' %} floating-consult--with-bar{% endunless %}{% endif %}" aria-label="예약 및 전화상담" data-nosnippet>
+  <a class="floating-consult__naver" href="https://m.place.naver.com/place/2054503954/ticket" referrerpolicy="no-referrer" target="_blank" rel="noopener noreferrer" aria-label="네이버 예약 (새 창)">
+    <svg viewBox="0 0 28 28" width="28" height="28" aria-hidden="true" focusable="false">
+      <path fill="currentColor" d="M2 3h8.15L18 14.23V3h8v22h-8.15L10 13.77V25H2z"/>
+    </svg>
+    네이버 예약
+  </a>
+  <a class="floating-consult__phone" href="tel:031-706-6544" aria-label="전화상담 031-706-6544" title="031-706-6544">
+    <svg viewBox="0 0 28 28" width="28" height="28" aria-hidden="true" focusable="false">
+      <path fill="currentColor" d="M6.5 3.7a1.9 1.9 0 0 1 2.8.3l3.1 4.5a1.9 1.9 0 0 1-.2 2.4l-2.1 2.2a16.9 16.9 0 0 0 5 5l2.2-2.1a1.9 1.9 0 0 1 2.4-.2l4.4 3.1c.9.6 1.1 1.9.4 2.8l-2 2.3a4 4 0 0 1-4.3 1.2A25.1 25.1 0 0 1 2.9 9.9a4 4 0 0 1 1.2-4.2z"/>
+      <path d="M16.5 3a10 10 0 0 1 8.5 8.5M16.5 7.4a5.6 5.6 0 0 1 4.1 4.1" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" fill="none"/>
+    </svg>
+    전화상담
+  </a>
+</nav>
