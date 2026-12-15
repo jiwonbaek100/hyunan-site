@@ -18,7 +18,7 @@
 
 {% include site-metrics.html %}
 </head><body><header class="site-header wrap"><a class="brand" href="/"><img src="/images/hyeonan-logo.png" alt="" width="25" height="27">법률사무소 현안</a>{% include site-links.html %}</header>
-<main class="wrap"><h1>{{ page.title }}</h1>{% if page.intro_chat %}{{ page.intro_chat }}{% endif %}<p class="lead">{{ page.description }}</p>{% if page.url contains '/property-guide/' and page.url != '/property-guide/' %}{% include property-consult.html placement="top" %}{% endif %}{{ content }}</main>
+<main class="wrap">{% if page.intro_chat %}<div class="tenant-intro">{% endif %}<h1>{{ page.title }}</h1>{% if page.intro_chat %}{{ page.intro_chat }}{% endif %}<p class="lead">{{ page.description }}</p>{% if page.intro_chat %}</div>{% endif %}{% if page.url contains '/property-guide/' and page.url != '/property-guide/' %}{% include property-consult.html placement="top" %}{% endif %}{{ content }}</main>
 {% include firm-footer.html %}
 {% include intake-modal.html %}<script src="/assets/intake.js?v=googleform-bar2" defer></script>  <script src="/assets/section-motion.js" defer></script>
 {% if page.url contains '/property-guide/' %}
