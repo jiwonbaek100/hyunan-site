@@ -1,0 +1,93 @@
+.property-contact {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  color: #12283d;
+  font-size: 16px;
+  line-height: 1.45;
+  letter-spacing: -.025em;
+  text-align: center;
+  max-width: 100%;
+}
+.property-contact a, .property-contact button {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0 6px;
+  padding: 13px 20px;
+  min-height: 52px;
+  max-width: 100%;
+  font: inherit;
+  font-weight: 600;
+  letter-spacing: inherit;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  cursor: pointer;
+  text-decoration: none;
+  word-break: keep-all;
+}
+.property-contact strong {font-weight: 700; white-space: nowrap}
+.property-contact .property-contact__book {background: #12283d; color: white; min-width: min(165px,100%)}
+.property-contact .property-contact__call {color: #12283d; background: white; border-color: #bdcbd4; font-size: 15px}
+.property-contact__call svg {flex-shrink: 0}
+.property-contact .property-contact__book:hover {background: #23415b}
+.property-contact .property-contact__call:hover {border-color: currentColor}
+.property-contact a:focus-visible, .property-contact button:focus-visible {outline: 3px solid #4387bf; outline-offset: 3px}
+.property-contact--top {margin: 0 0 32px}
+.property-contact--help {justify-content: center}
+.property-contact--help .property-contact__book {flex-direction: column; gap: 3px}
+.property-contact--help .property-contact__book span {font-size: 14px; font-weight: 400}
+.property-contact--service {flex: 0 1 470px; justify-content: flex-end}
+.property-contact--home {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  max-width: 472px;
+  margin: 32px auto 0;
+  gap: 8px 12px;
+  color: white;
+}
+.property-contact--home .property-contact__book, .property-contact--home .property-contact__general {
+  padding: 14px 8px;
+  min-width: 0;
+  height: 100%;
+  border-color: white;
+  border-radius: 4px;
+}
+.property-contact--home .property-contact__book {color: #12283d; background: white}
+.property-contact--home .property-contact__book strong {color: #087343}
+.property-contact--home .property-contact__general {color: white; background: rgba(15,33,49,.38)}
+.property-contact--home .property-contact__book:hover,
+.property-contact--home .property-contact__general:hover {color: #12283d; background: #e6eff4}
+.property-contact--home .property-contact__call {
+  grid-column: 1/-1;
+  justify-self: center;
+  min-height: 44px;
+  background: transparent;
+  padding: 8px 4px;
+  border: 0;
+  color: white;
+  text-shadow: 0 1px 5px #081723;
+}
+.property-contact--home .property-contact__call strong {text-decoration: underline; text-underline-offset: 4px}
+.property-contact--home a:focus-visible, .property-contact--home button:focus-visible {outline-color: white}
+@media (max-width: 900px) {
+  .property-contact--service {flex-direction: column; align-items: stretch; flex-basis: 300px}
+}
+@media (max-width: 760px) {
+  .property-contact--service {margin-top: 24px; align-items: center}
+  .property-contact--service a {width: 100%}
+}
+@media (max-width: 600px) {
+  .property-contact {font-size: 15px; gap: 8px}
+  .property-contact:not(.property-contact--home) a {width: 100%; padding: 12px 6px; min-height: 48px}
+  .property-contact--home {grid-template-columns: 1.35fr 1fr; margin-top: 24px}
+  .property-contact--home .property-contact__book, .property-contact--home .property-contact__general {font-size: 14px; padding: 12px 4px; gap: 0 4px}
+  .property-contact--home .property-contact__call {font-size: 14px}
+}
+@media (max-width: 359px) {
+  .property-contact--home {grid-template-columns: 1fr; max-width: 275px; margin-top: 15px}
+  .property-contact--home .property-contact__book, .property-contact--home .property-contact__general {min-height: 44px; padding-block: 8px}
+}
