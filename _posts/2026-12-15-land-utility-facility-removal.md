@@ -7,7 +7,7 @@ last_modified_at: 2026-12-15
 category: 성공사례
 practice: 부동산·토지인도
 author: 백지원 변호사
-image: /images/uploads/land-utility-facility-removal-first-page.png
+image: /images/uploads/land-utility-facility-removal-first-page.png?v=aea89ab5
 image_type: document
 image_alt: "식별정보를 가린 민사 판결문 첫 페이지"
 image_caption: "1심 판결문"

@@ -7,7 +7,7 @@ last_modified_at: 2026-12-15
 category: 성공사례
 practice: 부동산·중개사 손해배상
 author: 법률사무소 현안
-image: /images/uploads/broker-tax-guidance-civil-claim-first-page.png
+image: /images/uploads/broker-tax-guidance-civil-claim-first-page.png?v=aea89ab5
 image_type: document
 image_alt: "식별정보를 가린 민사 판결문 첫 페이지"
 image_caption: "1심 판결문"

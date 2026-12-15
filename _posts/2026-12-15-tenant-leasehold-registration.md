@@ -7,7 +7,7 @@ last_modified_at: 2026-12-15
 category: 성공사례
 practice: 부동산·주택임대차
 author: 법률사무소 현안
-image: /images/uploads/tenant-leasehold-registration-first-page.png
+image: /images/uploads/tenant-leasehold-registration-first-page.png?v=aea89ab5
 image_type: document
 image_alt: "식별정보를 가린 임차권등기 결정문 첫 페이지"
 image_caption: "임차권등기 결정문"
