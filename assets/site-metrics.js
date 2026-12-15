@@ -63,19 +63,24 @@
   }
   let opener = 'content';
   document.addEventListener('click', e => {
-    if (!enabled || e.defaultPrevented) return;
+    if (!enabled) return;
     const el = e.target.closest('a, [data-intake-open]');
     if (!el) return;
     if (el.hasAttribute('data-intake-open')) {
-      opener = place(el);
-      queueMicrotask(() => {
-        if (document.getElementById('intakeModal')?.classList.contains('open')) report('consult_open', opener);
-      });
-    } else if (el.protocol === 'tel:') report('phone_click',place(el));
+      // The intake button's own handler prevents default and opens the modal.
+      // Observe the resulting state on bubble, after the button has run.
+      if (document.getElementById('intakeModal')?.classList.contains('open')) {
+        opener = place(el);
+        report('consult_open', opener);
+      }
+      return;
+    }
+    if (e.defaultPrevented) return;
+    if (el.protocol === 'tel:') report('phone_click',place(el));
     else if (el.hostname === 'm.place.naver.com' && el.pathname === '/place/2054503954/ticket') report('naver_booking_click',place(el));
     else if (el.hostname === 'docs.google.com' && el.pathname.endsWith('/viewform')) report('consult_form_link',place(el));
     else if (el.origin === location.origin && el.pathname === '/contact/') report('consult_page_click',place(el));
-  }, true);
+  });
   // Native validation happens before submit. The independent Forms sheet confirms receipt.
   document.getElementById('intakeForm')?.addEventListener('submit', event => {
     if (!event.defaultPrevented) report('consult_submit',opener);
