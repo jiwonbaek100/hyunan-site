@@ -1,0 +1,7 @@
+.property-case-card { display:grid; grid-template-columns:64px minmax(0,1fr) auto; gap:14px; align-items:center; margin:18px 0 8px; padding:12px 14px; border:1px solid #ccd4d9; border-radius:8px; background:#fff; color:#12283d; text-decoration:none; }
+.property-case-card img { display:block; width:64px; height:76px; object-fit:contain; background:#f4f5f5; }
+.property-case-card strong,.property-case-card small { display:block; overflow-wrap:anywhere; line-height:1.55; }
+.property-case-card strong { font-size:15px; }
+.property-case-card small { margin-top:3px; font-size:13px; color:#465964; }
+.property-case-card:hover,.property-case-card:focus-visible { border-color:#546e80; }
+@media(max-width:480px){ .property-case-card {grid-template-columns:46px minmax(0,1fr) auto;gap:9px;padding:10px;} .property-case-card img {width:46px;height:62px;} }
