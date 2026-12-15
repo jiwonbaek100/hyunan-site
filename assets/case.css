@@ -73,3 +73,11 @@ a:focus-visible,button:focus-visible{outline:3px solid #447eab;outline-offset:5p
 @media(max-width:760px){.wrap{width:calc(100% - 40px)}.header{height:66px}.logo{font-size:16px;gap:8px}.logo img{width:22px;height:24px}.back{font-size:12px}.hero{padding:22px 0 34px}.breadcrumbs ol{font-size:11px;gap:7px;margin-bottom:25px}.hero-grid{grid-template-columns:1fr;gap:28px}.hero h1{font-size:30px;line-height:1.5;letter-spacing:-.04em}.eyebrow{margin-bottom:14px;font-size:12px}.lede{font-size:16px}.byline{margin-top:20px;gap:6px 14px;font-size:11px}.cover{max-width:320px;width:100%;margin-inline:auto}.cover--document{max-width:210px}.cover img{height:auto}.cover figcaption{margin-top:9px}.reading-layout,.reading-layout.has-toc{display:block;padding-top:28px;padding-bottom:56px}.article-toc{position:static;padding:18px 0 14px;margin-bottom:38px;border-bottom:1px solid var(--line)}.article-toc ol{display:grid;grid-template-columns:1fr 1fr;column-gap:18px}.article-toc li{border:0}.article-toc a{padding:9px 0;font-size:12px;gap:9px}.article-body{font-size:17px;line-height:1.95;letter-spacing:-.02em}.article-body h2{font-size:24px;margin-top:48px;padding-top:24px;margin-bottom:22px}.article-body p{margin-bottom:24px}.article-body blockquote{font-size:17px;padding-left:18px;margin:28px 0}.evidence{padding:12px;margin:30px 0}.evidence figcaption{font-size:11px;margin-top:12px}.cta{display:block;padding:25px}.cta button{margin-top:22px;width:100%;min-height:48px}.cta h2{font-size:21px}.footer-inner{display:block}.footer-inner a{display:inline-block;margin-top:10px}}
 @media(max-width:360px){.wrap{width:calc(100% - 32px)}.hero h1{font-size:27px}.logo{font-size:14px}.article-toc ol{grid-template-columns:1fr}.byline{gap:6px 10px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.decision-hero .hero-grid { grid-template-columns:minmax(0, 0.76fr) minmax(0, 1.24fr); gap:clamp(24px, 4vw, 54px) }
+.decision-hero .cover { width:100%; max-width:none }
+.decision-hero .cover img { height:auto; padding:clamp(8px, 1.5vw, 18px); background:white }
+@media (max-width:760px) {
+  .decision-hero .hero-grid { grid-template-columns:minmax(0, 1fr); gap:18px }
+  .decision-hero .cover img { padding:4px }
+}
