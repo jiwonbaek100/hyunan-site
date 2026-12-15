@@ -12,16 +12,27 @@ intro_chat: |
 <link rel="stylesheet" href="/assets/property-guide.css?v=guide-type3&amp;check=release">
 <link rel="stylesheet" href="/assets/property-case-card.css?v=guide-type3&amp;check=release">
 <style>
-.tenant-intro > h1 { font-size:clamp(25px,2.7vw,31px); line-height:1.45; word-break:keep-all; text-wrap:balance }
-.tenant-intro > .lead { font-size:16px }
-@media (min-width:800px) {
-  .tenant-intro { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); column-gap:clamp(1.5rem,4vw,3.5rem); margin-bottom:1.5rem }
-  .tenant-intro > h1 { grid-area:1 / 1; align-self:end; margin:0 0 .75rem }
-  .tenant-intro > .lead { grid-area:2 / 1; align-self:start; margin:0; word-break:keep-all }
-  .tenant-intro > .tenant-chat { grid-area:1 / 2 / 3 / 3; margin:0; width:100%; align-self:center }
+.tenant-intro {
+  box-sizing:border-box;
+  display:grid;
+  grid-template-areas:"title" "lead" "chat";
+  padding:clamp(1.4rem,4.5vw,3.75rem);
+  margin-bottom:1.75rem;
+  border-radius:1.25rem;
+  background:linear-gradient(112deg,#eef4f5 0%,#dce8ed 54%,#bed2de 100%);
 }
-
-.tenant-chat { box-sizing:border-box; max-width:42rem; margin:1.5rem 0; padding:clamp(1rem,4vw,2rem); background:#e8eff3; border-radius:1rem; color:#20323e }
+.tenant-intro > h1 { grid-area:title; align-self:end; margin:0; color:#132f42; font-size:clamp(1.65rem,2.7vw,2.2rem); line-height:1.4; word-break:keep-all; text-wrap:balance }
+.tenant-intro > .lead { grid-area:lead; align-self:start; margin:.85rem 0 0; color:#3f5968; font-size:1rem; line-height:1.7; word-break:keep-all }
+.tenant-chat { grid-area:chat; align-self:center; box-sizing:border-box; min-width:0; width:100%; margin:1.75rem 0 0; color:#20323e }
+@media (min-width:800px) {
+  .tenant-intro {
+    grid-template-areas:"title chat" "lead chat";
+    grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);
+    column-gap:clamp(2rem,5vw,4rem);
+    min-height:21rem;
+  }
+  .tenant-chat { margin:0 }
+}
 .tenant-chat figcaption { color:#4f606d; font-size:.875rem; margin-bottom:1rem }
 .tenant-message { width:fit-content; max-width:82%; animation:tenant-arrive .45s ease-out both }
 .tenant-message span { display:block; font-size:.875rem; margin-bottom:.3rem }
