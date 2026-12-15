@@ -9,3 +9,8 @@ main.wrap > .lead, main.wrap > p, .guide-article .landlord-steps a, .broker-case
 .guide-cta .button, .guide-help button {
   font-size: 14px;
 }
+
+.role-card .broker-summary { margin: 8px 0 0; font-size: 14px; }
+@media (any-pointer: coarse) {
+  .role-card .role-description { opacity: 1; max-height: none; }
+}
