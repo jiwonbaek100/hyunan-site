@@ -1,13 +1,4 @@
-<div class="property-contact property-contact--{{ include.placement }}" role="group" aria-label="부동산 상담">
-  <a class="property-contact__book" href="https://m.place.naver.com/place/2054503954/ticket" referrerpolicy="no-referrer">
-    {% if include.placement == 'help' %}<span>어디에 해당하는지 잘 모르겠어요</span>{% endif %}
-    {% if include.placement == 'home' %}부동산 상담 {% endif %}<strong>네이버 예약</strong>
-  </a>
-  {% if include.placement == 'home' %}
-  <button type="button" class="property-contact__general" data-intake-open data-intake-kind="종합" aria-haspopup="dialog">종합 법률상담</button>
-  {% endif %}
-  <a class="property-contact__call" href="tel:031-706-6544">
-    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3H4.5A1.5 1.5 0 0 0 3 4.7C4.1 13 11 19.9 19.3 21a1.5 1.5 0 0 0 1.7-1.5V16a1.5 1.5 0 0 0-1.2-1.5l-3.8-.8a1.5 1.5 0 0 0-1.4.5L13 16a16 16 0 0 1-5-5l1.8-1.6a1.5 1.5 0 0 0 .5-1.4l-.8-3.8A1.5 1.5 0 0 0 8 3Z"/></svg>
-    급한 상담은 전화로 <strong>031-706-6544</strong>
-  </a>
-</div>
+<a class="urgent-call urgent-call--{{ include.placement }}" href="tel:031-706-6544">
+  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3H4.5A1.5 1.5 0 0 0 3 4.7C4.1 13 11 19.9 19.3 21a1.5 1.5 0 0 0 1.7-1.5V16a1.5 1.5 0 0 0-1.2-1.5l-3.8-.8a1.5 1.5 0 0 0-1.4.5L13 16a16 16 0 0 1-5-5l1.8-1.6a1.5 1.5 0 0 0 .5-1.4l-.8-3.8A1.5 1.5 0 0 0 8 3Z"/></svg>
+  급한 상담은 전화로 <strong>031-706-6544</strong>
+</a>
