@@ -12,6 +12,15 @@ intro_chat: |
 <link rel="stylesheet" href="/assets/property-guide.css?v=guide-type3&amp;check=release">
 <link rel="stylesheet" href="/assets/property-case-card.css?v=guide-type3&amp;check=release">
 <style>
+.tenant-intro > h1 { font-size:clamp(25px,2.7vw,31px); line-height:1.45; word-break:keep-all; text-wrap:balance }
+.tenant-intro > .lead { font-size:16px }
+@media (min-width:800px) {
+  .tenant-intro { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); column-gap:clamp(1.5rem,4vw,3.5rem); margin-bottom:1.5rem }
+  .tenant-intro > h1 { grid-area:1 / 1; align-self:end; margin:0 0 .75rem }
+  .tenant-intro > .lead { grid-area:2 / 1; align-self:start; margin:0; word-break:keep-all }
+  .tenant-intro > .tenant-chat { grid-area:1 / 2 / 3 / 3; margin:0; width:100%; align-self:center }
+}
+
 .tenant-chat { box-sizing:border-box; max-width:42rem; margin:1.5rem 0; padding:clamp(1rem,4vw,2rem); background:#e8eff3; border-radius:1rem; color:#20323e }
 .tenant-chat figcaption { color:#4f606d; font-size:.875rem; margin-bottom:1rem }
 .tenant-message { width:fit-content; max-width:82%; animation:tenant-arrive .45s ease-out both }
