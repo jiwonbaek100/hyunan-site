@@ -5,6 +5,14 @@
       <address>대표변호사 안지훈 <span aria-hidden="true">·</span> <a href="tel:031-706-6544">031-706-6544</a><br>광고책임변호사 안지훈<br>경기도 성남시 분당구 서현로 216, 2층 201호</address>
     </div>
     <div class="firm-footer__links">{% include site-links.html %}</div>
+    {% if page.url == '/' %}
+    <nav aria-label="부동산 안내 바로가기" style="grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px 20px;font-size:14px">
+      <a href="/property-guide/tenant/">임차인</a><a href="/property-guide/landlord/">임대인</a>
+      <a href="/property-guide/buyer/">매수인</a><a href="/property-guide/seller/">매도인</a>
+      <a href="/property-guide/broker/">공인중개사</a><a href="/services/real-estate/">부동산 분쟁</a>
+      <a href="/services/commercial-lease/">상가임대차</a><a href="/services/eviction/">명도·민사집행</a>
+    </nav>
+    {% endif %}
     <div class="firm-footer__fine">
       <div>본 사이트의 내용은 일반적인 법률정보이며 개별 사건에 대한 법률 자문이 아닙니다.<br>© {{ site.time | date: '%Y' }} 법률사무소 현안. All rights reserved.</div>
       <a href="/privacy/">개인정보 처리방침</a>
