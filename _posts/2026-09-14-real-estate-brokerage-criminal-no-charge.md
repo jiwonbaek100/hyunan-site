@@ -27,7 +27,7 @@ last_modified_at: 2026-12-16
 **경찰 불송치**  
 경찰은 공인중개사법 위반 혐의에 대해 혐의없음으로 불송치했습니다.
 
-<details class="case-materials"><summary>이 사건의 관련 자료 보기</summary>
+<section class="case-materials" aria-label="사건 관련 자료">
 <figure class="evidence">
   <a class="evidence-link" href="/images/uploads/case-brokerage-criminal-no-charge-opinion-excerpt.png" target="_blank" rel="noopener" aria-label="공인중개사의 확인·설명의무 범위와 형사책임 성립 여부를 검토한 변호인 의견서 일부 원본 새 창에서 보기"><img src="/images/uploads/case-brokerage-criminal-no-charge-opinion-excerpt.png" width="1095" height="690" alt="공인중개사의 확인·설명의무 범위와 형사책임 성립 여부를 검토한 변호인 의견서 일부" loading="lazy" decoding="async"></a>
   <figcaption><span>공인중개사의 확인·설명의무 범위와 형사책임 성립 여부를 검토한 변호인 의견서 일부입니다. 사건 관련 식별정보와 사무실 정보는 제외했습니다.</span><a href="/images/uploads/case-brokerage-criminal-no-charge-opinion-excerpt.png" target="_blank" rel="noopener">원본 보기 ↗</a></figcaption>
@@ -36,4 +36,4 @@ last_modified_at: 2026-12-16
   <a class="evidence-link" href="/images/uploads/case-brokerage-criminal-no-charge-client-message.png" target="_blank" rel="noopener" aria-label="불송치 결과를 전달받은 뒤 의뢰인이 전한 답변 원본 새 창에서 보기"><img src="/images/uploads/case-brokerage-criminal-no-charge-client-message.png" width="353" height="515" alt="불송치 결과를 전달받은 뒤 의뢰인이 전한 답변" loading="lazy" decoding="async"></a>
   <figcaption><span>불송치 결과를 전달받은 뒤 의뢰인이 전한 답변입니다. 프로필과 이름 등 식별정보는 비식별 처리했습니다.</span><a href="/images/uploads/case-brokerage-criminal-no-charge-client-message.png" target="_blank" rel="noopener">원본 보기 ↗</a></figcaption>
 </figure>
-</details>
+</section>

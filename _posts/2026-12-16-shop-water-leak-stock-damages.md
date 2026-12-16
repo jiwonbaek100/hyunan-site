@@ -24,8 +24,8 @@ last_modified_at: 2026-12-16
 **상품 손해는 청구액의 40% 인정**  
 법원은 상품 손해로 424만 6,800원을 인정했습니다. 보증금 1,000만 원은 별도로 전액 인정해 주문에 적힌 지급 원금은 1,424만 6,800원입니다. 에어컨 잔존가치 37만 원 청구는 기각됐습니다.
 
-<details class="case-materials"><summary>이 사건의 관련 자료 보기</summary>
+<section class="case-materials" aria-label="사건 관련 자료">
 <figure class="evidence evidence--document"><a href="/images/uploads/leak-loss-brief.webp"><img src="/images/uploads/leak-loss-brief.webp" alt="임차인이 제출한 피해 목록과 현장 사진을 검토한 준비서면 발췌" width="631" height="326" loading="lazy"></a><figcaption>임차인이 제출한 피해 목록과 현장 사진을 검토한 준비서면 발췌 · <a href="/images/uploads/leak-loss-brief.webp">크게 보기</a></figcaption></figure>
-</details>
+</section>
 
 [현안 네이버 블로그에서 이 사건 읽기](https://blog.naver.com/an_law/224455628044)

@@ -27,8 +27,8 @@ last_modified_at: 2026-12-16
 **중개사에 대한 1심 청구 전부 기각**  
 1심 법원은 중개사의 답변과 손해 사이의 인과관계를 인정하기 어렵다고 판단해 중개사와 협회에 대한 청구를 모두 기각했습니다. 다른 피고에게는 일부 책임을 인정했고, 원고가 항소했습니다.
 
-<details class="case-materials"><summary>이 사건의 관련 자료 보기</summary>
+<section class="case-materials" aria-label="사건 관련 자료">
 <figure class="evidence evidence--document"><a href="/images/uploads/broker-tax-brief.webp"><img src="/images/uploads/broker-tax-brief.webp" alt="세무 관련 대화가 오간 경위를 밝힌 중개사 측 준비서면 발췌" width="663" height="432" loading="lazy"></a><figcaption>세무 관련 대화가 오간 경위를 밝힌 중개사 측 준비서면 발췌 · <a href="/images/uploads/broker-tax-brief.webp">크게 보기</a></figcaption></figure>
-</details>
+</section>
 
 [현안 네이버 블로그에서 이 사건 읽기](https://blog.naver.com/an_law/224462038886)

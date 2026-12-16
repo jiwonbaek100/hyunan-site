@@ -29,7 +29,7 @@ last_modified_at: 2026-12-16
 **두 의뢰인 모두 집행유예**  
 법원은 두 사람에게 각각 징역형을 선고하면서 형의 집행을 유예했습니다. 두 의뢰인 모두 법정구속을 피했고, 현안은 선고 뒤 사회봉사명령 등 판결에 따른 의무를 안내했습니다.
 
-<details class="case-materials"><summary>이 사건의 관련 자료 보기</summary>
+<section class="case-materials" aria-label="사건 관련 자료">
 <figure class="evidence">
   <a class="evidence-link" href="/images/uploads/case-investment-fraud-opinion-role.png" target="_blank" rel="noopener" aria-label="다른 팀의 범행에 대한 인식 범위를 살핀 변호인의견서 일부 원본 새 창에서 보기"><img src="/images/uploads/case-investment-fraud-opinion-role.png" width="637" height="162" alt="다른 팀의 범행에 대한 인식 범위를 살핀 변호인의견서 일부" loading="lazy" decoding="async"></a>
   <figcaption><span>법률사무소 현안 투자사기 변호인의견서</span><a href="/images/uploads/case-investment-fraud-opinion-role.png" target="_blank" rel="noopener">원본 보기 ↗</a></figcaption>
@@ -46,4 +46,4 @@ last_modified_at: 2026-12-16
   <a class="evidence-link" href="/images/uploads/case-investment-fraud-client-message.png" target="_blank" rel="noopener" aria-label="선고 후 판결 내용과 사회봉사명령을 안내한 대화 원본 새 창에서 보기"><img src="/images/uploads/case-investment-fraud-client-message.png" width="1064" height="1337" alt="선고 후 판결 내용과 사회봉사명령을 안내한 대화" loading="lazy" decoding="async"></a>
   <figcaption><span>선고 후 안내와 의뢰인의 답변</span><a href="/images/uploads/case-investment-fraud-client-message.png" target="_blank" rel="noopener">원본 보기 ↗</a></figcaption>
 </figure>
-</details>
+</section>

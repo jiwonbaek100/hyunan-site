@@ -138,5 +138,4 @@ a:focus-visible,button:focus-visible{outline:3px solid #447eab;outline-offset:5p
 .case-order img { display:block; width:100%; height:auto; border:1px solid var(--line) }
 .case-order figcaption { color:var(--muted); margin-top:.45em; font-size:13px }
 .case-materials { margin:2em 0; padding:1em 0; border-block:1px solid var(--line) }
-.case-materials summary { cursor:pointer; font-weight:600 }
 @media(max-width:600px){.decision-below .stamped-document{padding:8px 8px 0}}

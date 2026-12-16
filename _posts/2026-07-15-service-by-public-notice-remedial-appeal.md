@@ -26,6 +26,6 @@ last_modified_at: 2026-12-16
 **대법원 파기환송**  
 대법원은 추완상고를 받아들여 원심판결을 파기하고 사건을 돌려보냈습니다. 의뢰인은 환송심에서 보증금을 반환할 사람이 누구인지 다시 다툴 기회를 얻었습니다.
 
-<details class="case-materials"><summary>이 사건의 관련 자료 보기</summary>
-<figure class="evidence"><a href="/images/case-remedial-appeal-client-feedback.png"><img src="/images/case-remedial-appeal-client-feedback.png" alt="추완상고 상고이유서 초안을 검토한 의뢰인의 실제 피드백. 개인정보와 문서 식별정보는 가렸습니다." loading="lazy"></a></figure>
-</details>
+<section class="case-materials" aria-label="사건 관련 자료">
+<figure class="evidence"><a href="/images/case-remedial-appeal-client-feedback.png"><img src="/images/case-remedial-appeal-client-feedback.png" alt="추완상고 상고이유서 초안을 검토한 의뢰인의 실제 피드백. 개인정보와 문서 식별정보는 가렸습니다." loading="lazy"></a><figcaption>추완상고 상고이유서 초안을 검토한 의뢰인의 실제 피드백. 개인정보와 문서 식별정보는 가렸습니다.</figcaption></figure>
+</section>
