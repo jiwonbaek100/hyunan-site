@@ -54,7 +54,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #447eab;outline-offset:5p
 .article-body p:has(>img)+p:has(>em:only-child){font-size:13px;color:var(--muted);text-align:center;line-height:1.75}
 .evidence{margin:38px 0;background:var(--soft);border:1px solid var(--line);padding:22px}
 .evidence-link{display:block}
-.evidence img{width:auto;max-width:100%;height:auto;margin:auto;background:#fff}
+.evidence img{display:block;width:auto;max-width:100%;height:auto;margin:auto;background:#fff}
 .evidence--document img{max-width:min(100%,560px)}
 .evidence--message img{max-width:min(100%,420px)}
 .evidence figcaption{display:flex;justify-content:space-between;align-items:start;gap:16px;margin-top:16px;font-size:12px;line-height:1.8;color:var(--muted);letter-spacing:0}
@@ -89,7 +89,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #447eab;outline-offset:5p
 .decision-stamp {
   position:absolute;
   left:50%;
-  top:53%;
+  top:50%;
   translate:-50% -50%;
   width:80%;
   text-align:center;
@@ -130,7 +130,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #447eab;outline-offset:5p
 
 /* Give the seal its own margin so the order remains legible. */
 .decision-below { margin-inline:auto }
-.decision-below .stamped-document { padding:16px 16px 0; background:#edf0f1; border:1px solid var(--line); text-align:right }
+.decision-below .stamped-document { padding:16px 16px 0; background:#edf0f1; border:1px solid var(--line); text-align:center }
 .decision-below .stamped-document img { display:block; object-fit:contain; max-height:none; aspect-ratio:auto; border:1px solid #d4d9dc; background:white }
 .stamped-document .decision-stamp { position:relative; display:inline-block; left:auto; top:auto; translate:none; width:auto; min-width:40%; max-width:95%; margin:.22em .08em .31em; padding:.12em .32em; font-size:clamp(32px,9cqi,62px); text-align:center }
 .stamped-document .decision-stamp--long { font-size:clamp(22px,6cqi,42px) }
