@@ -111,12 +111,12 @@
           </div>
         </div>
       </header>
-      {% if page.decision_stamp %}<div class="decision-below">{{ case_cover }}</div>{% endif %}
       <div class="wrap reading-layout{% if page.toc %} has-toc{% endif %}">
         {% if page.toc %}
         <nav class="article-toc" aria-labelledby="toc-title"><h2 id="toc-title">이 글의 순서</h2><ol>{% for item in page.toc %}<li><a href="#{{ item.id }}">{{ item.title }}</a></li>{% endfor %}</ol></nav>
         {% endif %}
         <div class="article-body" id="article-content">
+          {% if page.decision_stamp %}<div class="decision-below">{{ case_cover }}</div>{% endif %}
           {{ content }}
           <aside class="notice" aria-label="사례 안내"><p>{{ page.notice | default: '※ 구체적인 결과는 개별 사건의 사실관계와 증거에 따라 달라질 수 있습니다. 이 글은 일반적인 법률정보이며 개별 사건에 대한 법률자문이 아닙니다.' }}</p></aside>
           <section class="cta" aria-label="사건 상담"><div><h2>내 사건도 검토가 필요하다면</h2><p>법률사무소 현안 · 성남·분당</p></div><button type="button" data-intake-open>사건 문의하기 →</button></section>

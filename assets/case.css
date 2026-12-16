@@ -82,14 +82,16 @@ a:focus-visible,button:focus-visible{outline:3px solid #447eab;outline-offset:5p
   .decision-hero .cover img { padding:4px }
 }
 
-.decision-below { width:min(calc(100% - 40px), 36rem); margin:clamp(16px,3vw,32px) auto 0 }
+.decision-below { width:min(100%, 36rem); margin:0 0 2rem }
 .decision-below .cover { width:100%; max-width:none; margin:0 }
 .stamped-decision { position:relative; display:block; isolation:isolate }
 .decision-below .stamped-decision img { padding:0; width:100%; height:auto }
 .decision-stamp {
   position:absolute;
-  right:5%;
-  top:5%;
+  left:52%;
+  top:53%;
+  translate:-50% -50%;
+  scale:1.65;
   border:4px double currentColor;
   border-radius:.24em;
   padding:.15em .4em;
@@ -98,14 +100,14 @@ a:focus-visible,button:focus-visible{outline:3px solid #447eab;outline-offset:5p
   font-size:clamp(20px,2.2vw,30px);
   letter-spacing:.025em;
   line-height:1.2;
-  transform:rotate(-9deg);
+  transform:rotate(-12deg);
   pointer-events:none;
   animation:decision-imprint .46s .32s both;
 }
 @keyframes decision-imprint {
   0% { opacity:0; transform:scale(1.7) rotate(-15deg) }
-  65% { opacity:1; transform:scale(.94) rotate(-9deg) }
-  84% { transform:scale(1.025) rotate(-9deg) }
-  100% { opacity:1; transform:scale(1) rotate(-9deg) }
+  65% { opacity:1; transform:scale(.94) rotate(-12deg) }
+  84% { transform:scale(1.025) rotate(-12deg) }
+  100% { opacity:1; transform:scale(1) rotate(-12deg) }
 }
 @media (prefers-reduced-motion:reduce) { .decision-stamp { animation:none } }
