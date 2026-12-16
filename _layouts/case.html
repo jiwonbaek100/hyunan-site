@@ -80,7 +80,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="{{ '/assets/case.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/case.css' | relative_url }}{% if page.decision_stamp %}?v=imprint-large-2{% endif %}">
   <link rel="stylesheet" href="{{ '/assets/intake.css' | relative_url }}">
 <link rel="stylesheet" href="/assets/firm-footer.css?v=20261123a">
 
@@ -129,5 +129,19 @@
   {% include intake-modal.html %}
   <script src="/assets/intake.js?v=googleform-bar2" defer></script>
   <script src="/assets/section-motion.js" defer></script>
+{% if page.decision_stamp %}
+  <script>
+    const stamp = document.querySelector('.decision-stamp');
+    if (stamp && 'IntersectionObserver' in window) {
+      const observer = new IntersectionObserver(([entry]) => {
+        if (entry.isIntersecting) {
+          stamp.classList.add('is-imprinting');
+          observer.disconnect();
+        }
+      }, {threshold:0.8});
+      observer.observe(stamp);
+    }
+  </script>
+  {% endif %}
 </body>
 </html>
