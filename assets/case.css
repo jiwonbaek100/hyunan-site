@@ -84,30 +84,37 @@ a:focus-visible,button:focus-visible{outline:3px solid #447eab;outline-offset:5p
 
 .decision-below { width:min(100%, 36rem); margin:0 0 2rem }
 .decision-below .cover { width:100%; max-width:none; margin:0 }
-.stamped-decision { position:relative; display:block; isolation:isolate }
+.stamped-decision { container-type:inline-size; position:relative; display:block; isolation:isolate }
 .decision-below .stamped-decision img { padding:0; width:100%; height:auto }
 .decision-stamp {
   position:absolute;
-  left:52%;
+  left:50%;
   top:53%;
   translate:-50% -50%;
-  scale:1.65;
-  border:4px double currentColor;
-  border-radius:.24em;
-  padding:.15em .4em;
-  color:#b12529;
+  width:80%;
+  text-align:center;
+  white-space:nowrap;
+  border:clamp(4px,1.3cqi,8px) solid currentColor;
+  outline:2px solid currentColor;
+  outline-offset:-.13em;
+  border-radius:.09em;
+  padding:.06em 0 .1em;
+  color:#bd2028;
+  background:rgba(255,255,255,.88);
   font-weight:900;
-  font-size:clamp(20px,2.2vw,30px);
-  letter-spacing:.025em;
-  line-height:1.2;
-  transform:rotate(-12deg);
+  font-size:12cqi;
+  letter-spacing:.03em;
+  line-height:1.08;
+  transform:rotate(-8deg);
   pointer-events:none;
-  animation:decision-imprint .46s .32s both;
+  }
+.decision-stamp.is-imprinting {
+  animation:decision-imprint .56s both;
 }
 @keyframes decision-imprint {
   0% { opacity:0; transform:scale(1.7) rotate(-15deg) }
-  65% { opacity:1; transform:scale(.94) rotate(-12deg) }
-  84% { transform:scale(1.025) rotate(-12deg) }
-  100% { opacity:1; transform:scale(1) rotate(-12deg) }
+  65% { opacity:1; transform:scale(.94) rotate(-8deg) }
+  84% { transform:scale(1.025) rotate(-8deg) }
+  100% { opacity:1; transform:scale(1) rotate(-8deg) }
 }
-@media (prefers-reduced-motion:reduce) { .decision-stamp { animation:none } }
+@media (prefers-reduced-motion:reduce) { .decision-stamp.is-imprinting { animation:none } }
