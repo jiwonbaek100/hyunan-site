@@ -81,3 +81,30 @@ a:focus-visible,button:focus-visible{outline:3px solid #447eab;outline-offset:5p
   .decision-hero .hero-grid { grid-template-columns:minmax(0, 1fr); gap:18px }
   .decision-hero .cover img { padding:4px }
 }
+
+.decision-hero .cover:has(.stamped-decision) { max-width:28rem; justify-self:center }
+.stamped-decision { position:relative; display:block; isolation:isolate }
+.decision-hero .stamped-decision img { padding:0; width:100%; height:auto }
+.decision-stamp {
+  position:absolute;
+  right:5%;
+  top:5%;
+  border:4px double currentColor;
+  border-radius:.24em;
+  padding:.15em .4em;
+  color:#b12529;
+  font-weight:900;
+  font-size:clamp(20px,2.2vw,30px);
+  letter-spacing:.025em;
+  line-height:1.2;
+  transform:rotate(-9deg);
+  pointer-events:none;
+  animation:decision-imprint .46s .32s both;
+}
+@keyframes decision-imprint {
+  0% { opacity:0; transform:scale(1.7) rotate(-15deg) }
+  65% { opacity:1; transform:scale(.94) rotate(-9deg) }
+  84% { transform:scale(1.025) rotate(-9deg) }
+  100% { opacity:1; transform:scale(1) rotate(-9deg) }
+}
+@media (prefers-reduced-motion:reduce) { .decision-stamp { animation:none } }

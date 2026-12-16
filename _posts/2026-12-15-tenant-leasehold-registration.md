@@ -8,7 +8,7 @@ category: 성공사례
 practice: 부동산·주택임대차
 author: 법률사무소 현안
 image: /images/uploads/tenant-renewal-decision-redacted.webp
-decision_banner: /images/uploads/tenant-renewal-banner.webp
+decision_stamp: "인용 성공"
 image_type: document
 image_alt: "수원지방법원 결정문. 소송대리인 변호사 안지훈과 주택임차권등기를 명한 주문을 빨간 테두리로 표시했습니다."
 image_caption: "수원지방법원 주택임차권등기 결정문"
