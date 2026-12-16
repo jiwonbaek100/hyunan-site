@@ -82,9 +82,10 @@ a:focus-visible,button:focus-visible{outline:3px solid #447eab;outline-offset:5p
   .decision-hero .cover img { padding:4px }
 }
 
-.decision-hero .cover:has(.stamped-decision) { max-width:28rem; justify-self:center }
+.decision-below { width:min(calc(100% - 40px), 36rem); margin:clamp(16px,3vw,32px) auto 0 }
+.decision-below .cover { width:100%; max-width:none; margin:0 }
 .stamped-decision { position:relative; display:block; isolation:isolate }
-.decision-hero .stamped-decision img { padding:0; width:100%; height:auto }
+.decision-below .stamped-decision img { padding:0; width:100%; height:auto }
 .decision-stamp {
   position:absolute;
   right:5%;

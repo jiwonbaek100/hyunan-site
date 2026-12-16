@@ -91,23 +91,27 @@
   <header class="header"><div class="wrap nav"><a class="logo" href="/"><img src="/images/hyeonan-logo.png" alt="" width="25" height="27">법률사무소 현안</a><a class="back" href="/insights/">성공사례 전체보기 →</a></div></header>
   <main id="main">
     <article aria-labelledby="article-title">
-      <header class="hero{% if page.decision_banner or page.decision_stamp %} decision-hero{% endif %}">
+      {% capture case_cover %}
+<figure class="cover{% if page.image_type == 'document' %} cover--document{% endif %}">
+              <a {% if page.decision_stamp %}class="stamped-decision" {% endif %}href="{{ page.image | relative_url }}" target="_blank" rel="noopener" aria-label="{{ page.image_alt | default: page.title | escape }} — 원본 크기로 보기 (새 창)"><img src="{{ page.decision_banner | default: page.image | relative_url }}" alt="{{ page.image_alt | default: page.title | escape }}"{% if page.decision_banner %} width="1050" height="460"{% elsif page.image_width %} width="{{ page.image_width }}" height="{{ page.image_height }}"{% endif %} loading="eager" fetchpriority="high">{% if page.decision_stamp %}<span class="decision-stamp">{{ page.decision_stamp | escape }}</span>{% endif %}</a>
+              {% if page.image_caption %}<figcaption>{{ page.image_caption }} · <a href="{{ page.image | relative_url }}" target="_blank" rel="noopener">{% if page.decision_banner or page.decision_stamp %}결정문 첫 장 크게 보기{% else %}크게 보기{% endif %} ↗</a></figcaption>{% endif %}
+            </figure>
+      {% endcapture %}
+      <header class="hero{% if page.decision_banner %} decision-hero{% endif %}">
         <div class="wrap">
           
-          <div class="hero-grid">
+          <div{% unless page.decision_stamp %} class="hero-grid"{% endunless %}>
             <div>
               <p class="eyebrow"><span class="category">{{ page.category }}</span><span>{{ page.practice }}</span></p>
               <h1 id="article-title">{{ page.title }}</h1>
               <p class="lede">{{ page.description }}</p>
               <div class="byline"><a href="/">{{ page.author }}</a><span>게시 <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%Y.%m.%d' }}</time></span>{% if page.last_modified_at %}<span>수정 <time datetime="{{ page.last_modified_at | date_to_xmlschema }}">{{ page.last_modified_at | date: '%Y.%m.%d' }}</time></span>{% endif %}</div>
             </div>
-            <figure class="cover{% if page.image_type == 'document' %} cover--document{% endif %}">
-              <a {% if page.decision_stamp %}class="stamped-decision" {% endif %}href="{{ page.image | relative_url }}" target="_blank" rel="noopener" aria-label="{{ page.image_alt | default: page.title | escape }} — 원본 크기로 보기 (새 창)"><img src="{{ page.decision_banner | default: page.image | relative_url }}" alt="{{ page.image_alt | default: page.title | escape }}"{% if page.decision_banner %} width="1050" height="460"{% elsif page.image_width %} width="{{ page.image_width }}" height="{{ page.image_height }}"{% endif %} loading="eager" fetchpriority="high">{% if page.decision_stamp %}<span class="decision-stamp">{{ page.decision_stamp | escape }}</span>{% endif %}</a>
-              {% if page.image_caption %}<figcaption>{{ page.image_caption }} · <a href="{{ page.image | relative_url }}" target="_blank" rel="noopener">{% if page.decision_banner or page.decision_stamp %}결정문 첫 장 크게 보기{% else %}크게 보기{% endif %} ↗</a></figcaption>{% endif %}
-            </figure>
+            {% unless page.decision_stamp %}{{ case_cover }}{% endunless %}
           </div>
         </div>
       </header>
+      {% if page.decision_stamp %}<div class="decision-below">{{ case_cover }}</div>{% endif %}
       <div class="wrap reading-layout{% if page.toc %} has-toc{% endif %}">
         {% if page.toc %}
         <nav class="article-toc" aria-labelledby="toc-title"><h2 id="toc-title">이 글의 순서</h2><ol>{% for item in page.toc %}<li><a href="#{{ item.id }}">{{ item.title }}</a></li>{% endfor %}</ol></nav>
