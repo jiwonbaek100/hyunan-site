@@ -13,6 +13,9 @@ image: /images/uploads/case-records/assistant-page.webp
 image_alt: "서울중앙지방검찰청 불기소결정서 첫 장"
 image_caption: "서울중앙지방검찰청 불기소결정서 첫 장"
 last_modified_at: 2026-12-16
+client_reviews:
+  - image: "/images/uploads/review-broker-assistant.webp"
+    caption: "중개보조원 혐의없음 처분 소식을 전한 대화"
 ---
 
 **사건 경위**  

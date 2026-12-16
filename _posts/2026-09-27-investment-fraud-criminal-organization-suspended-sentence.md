@@ -18,6 +18,9 @@ published: true
 order_image: /images/uploads/case-investment-fraud-judgment-order.png
 order_caption: "두 의뢰인에 대한 집행유예 주문 발췌"
 last_modified_at: 2026-12-16
+client_reviews:
+  - image: "/images/story/message-6.png"
+    caption: "집행유예 선고 후 사회봉사명령을 안내한 대화"
 ---
 
 **사건 경위**  
@@ -42,8 +45,5 @@ last_modified_at: 2026-12-16
   <a class="evidence-link" href="/images/uploads/case-investment-fraud-opinion-recovery.png" target="_blank" rel="noopener" aria-label="피해 회복 경위를 정리한 변호인의견서 일부 원본 새 창에서 보기"><img src="/images/uploads/case-investment-fraud-opinion-recovery.png" width="632" height="130" alt="피해 회복 경위를 정리한 변호인의견서 일부" loading="lazy" decoding="async"></a>
   <figcaption><span>변호인의견서 · 피해 회복</span><a href="/images/uploads/case-investment-fraud-opinion-recovery.png" target="_blank" rel="noopener">원본 보기 ↗</a></figcaption>
 </figure>
-<figure class="evidence evidence--message">
-  <a class="evidence-link" href="/images/uploads/case-investment-fraud-client-message.png" target="_blank" rel="noopener" aria-label="선고 후 판결 내용과 사회봉사명령을 안내한 대화 원본 새 창에서 보기"><img src="/images/uploads/case-investment-fraud-client-message.png" width="1064" height="1337" alt="선고 후 판결 내용과 사회봉사명령을 안내한 대화" loading="lazy" decoding="async"></a>
-  <figcaption><span>선고 후 안내와 의뢰인의 답변</span><a href="/images/uploads/case-investment-fraud-client-message.png" target="_blank" rel="noopener">원본 보기 ↗</a></figcaption>
-</figure>
+
 </section>

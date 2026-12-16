@@ -15,6 +15,11 @@ image_caption: "대법원 제3부 판결문 첫 장"
 order_image: /images/uploads/case-records/appeal-order.webp
 order_caption: "둘째 장에 기재된 서울고등법원 파기환송 주문"
 last_modified_at: 2026-12-16
+client_reviews:
+  - image: "/images/story/message-1.png"
+    caption: "상고이유서 초안을 읽고 의뢰인이 보내주신 답장"
+  - image: "/images/uploads/review-appeal-final.webp"
+    caption: "상고이유서 최종본을 함께 확인한 대화"
 ---
 
 **사건 경위**  
@@ -26,6 +31,4 @@ last_modified_at: 2026-12-16
 **대법원 파기환송**  
 대법원은 추완상고를 받아들여 원심판결을 파기하고 사건을 돌려보냈습니다. 의뢰인은 환송심에서 보증금을 반환할 사람이 누구인지 다시 다툴 기회를 얻었습니다.
 
-<section class="case-materials" aria-label="사건 관련 자료">
-<figure class="evidence"><a href="/images/case-remedial-appeal-client-feedback.png"><img src="/images/case-remedial-appeal-client-feedback.png" alt="추완상고 상고이유서 초안을 검토한 의뢰인의 실제 피드백. 개인정보와 문서 식별정보는 가렸습니다." loading="lazy"></a><figcaption>추완상고 상고이유서 초안을 검토한 의뢰인의 실제 피드백. 개인정보와 문서 식별정보는 가렸습니다.</figcaption></figure>
-</section>
+

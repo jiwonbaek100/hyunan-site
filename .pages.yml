@@ -43,6 +43,19 @@ content:
         label: 대표 이미지
         type: image
         default: /images/office-meeting.jpg
+      - name: client_reviews
+        label: 의뢰인 후기
+        type: object
+        list: true
+        fields:
+          - name: image
+            label: 공개용 대화 전체 이미지
+            type: image
+            required: true
+          - name: caption
+            label: 후기 설명
+            type: string
+            required: true
       - name: published
         label: 공개
         type: boolean

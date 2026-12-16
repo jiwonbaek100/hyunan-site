@@ -15,6 +15,13 @@ image_caption: "서울서부지방검찰청 불기소이유통지서 첫 장"
 order_image: /images/uploads/case-records/injury-order.webp
 order_caption: "별지에 기재된 상해 기소유예 처분"
 last_modified_at: 2026-12-16
+client_reviews:
+  - image: "/images/uploads/review-injury-notice.webp"
+    caption: "기소유예 소식을 전한 뒤 의뢰인이 보내주신 답장"
+  - image: "/images/story/message-2.png"
+    caption: "처분 후 유의사항을 안내받고 보내주신 감사 인사"
+  - image: "/images/story/message-3.png"
+    caption: "불기소이유통지서를 확인한 뒤 보내주신 감사 인사"
 ---
 
 **사건 경위**  
@@ -28,5 +35,5 @@ CCTV에서 충돌이 시작된 경위와 지속된 시간을 확인했습니다.
 
 <section class="case-materials" aria-label="사건 관련 자료">
 <figure class="evidence"><a href="/images/case-injury-deferred-prosecution-opinion.png"><img src="/images/case-injury-deferred-prosecution-opinion.png" alt="피해 회복과 초범, 우발성 및 낮은 재범 위험을 설명하며 기소유예를 요청한 변호인 의견서 일부" loading="lazy"></a><figcaption>피해 회복과 초범, 우발성 및 낮은 재범 위험을 설명하며 기소유예를 요청한 변호인 의견서 일부</figcaption></figure>
-<figure class="evidence"><a href="/images/case-injury-deferred-prosecution-client-feedback.png"><img src="/images/case-injury-deferred-prosecution-client-feedback.png" alt="기소유예 처분 후 주의사항을 안내받고 감사를 전한 의뢰인의 실제 피드백" loading="lazy"></a><figcaption>기소유예 처분 후 주의사항을 안내받고 감사를 전한 의뢰인의 실제 피드백</figcaption></figure>
+
 </section>

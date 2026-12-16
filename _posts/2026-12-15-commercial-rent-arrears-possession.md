@@ -13,6 +13,9 @@ image: /images/uploads/case-records/possession-page.webp
 image_alt: "수원지방법원 성남지원 점유이전금지가처분 결정문 첫 장"
 image_caption: "수원지방법원 성남지원 점유이전금지가처분 결정문 첫 장"
 last_modified_at: 2026-12-16
+client_reviews:
+  - image: "/images/uploads/review-possession.webp"
+    caption: "상가 열쇠를 돌려받고 보증금을 정산한 뒤 보내주신 감사 인사"
 ---
 
 **사건 경위**  
@@ -24,8 +27,6 @@ last_modified_at: 2026-12-16
 **열쇠 반환과 보증금 정산**  
 현안은 시설 철거일과 열쇠 인도일을 협의하고, 밀린 월세와 철거비 등을 반영한 정산표를 전달했습니다. 약속한 날 임차인이 시설을 철거하고 열쇠를 넘겼습니다. 임대인들은 점포 상태를 직접 확인한 뒤 남은 보증금을 지급했습니다.
 
-<section class="case-materials" aria-label="사건 관련 자료">
-<figure class="evidence evidence--message"><img src="/images/uploads/commercial-possession-handover.webp" alt="지금 열쇠받고 철거비 보증금차액 입금했습니다." width="171" height="65" loading="lazy"><figcaption>열쇠 수령과 정산 완료를 알린 의뢰인 메시지</figcaption></figure>
-</section>
+
 
 [현안 네이버 블로그에서 이 사건 읽기](https://blog.naver.com/an_law/224517837664)

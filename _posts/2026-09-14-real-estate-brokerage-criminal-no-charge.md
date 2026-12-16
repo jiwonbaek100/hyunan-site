@@ -16,6 +16,9 @@ image_width: 1488
 image_height: 2105
 notice: "※ 실제 수행사건의 쟁점과 결과를 바탕으로 작성했으며 개인정보 보호를 위해 세부 사실을 일반화했습니다. 사건 결과는 구체적인 사실관계와 증거에 따라 달라질 수 있습니다."
 last_modified_at: 2026-12-16
+client_reviews:
+  - image: "/images/uploads/case-brokerage-criminal-no-charge-client-message.png"
+    caption: "불송치 결과를 전달받은 공인중개사가 보내주신 답장"
 ---
 
 **사건 경위**  
@@ -32,8 +35,5 @@ last_modified_at: 2026-12-16
   <a class="evidence-link" href="/images/uploads/case-brokerage-criminal-no-charge-opinion-excerpt.png" target="_blank" rel="noopener" aria-label="공인중개사의 확인·설명의무 범위와 형사책임 성립 여부를 검토한 변호인 의견서 일부 원본 새 창에서 보기"><img src="/images/uploads/case-brokerage-criminal-no-charge-opinion-excerpt.png" width="1095" height="690" alt="공인중개사의 확인·설명의무 범위와 형사책임 성립 여부를 검토한 변호인 의견서 일부" loading="lazy" decoding="async"></a>
   <figcaption><span>공인중개사의 확인·설명의무 범위와 형사책임 성립 여부를 검토한 변호인 의견서 일부입니다. 사건 관련 식별정보와 사무실 정보는 제외했습니다.</span><a href="/images/uploads/case-brokerage-criminal-no-charge-opinion-excerpt.png" target="_blank" rel="noopener">원본 보기 ↗</a></figcaption>
 </figure>
-<figure class="evidence evidence--message">
-  <a class="evidence-link" href="/images/uploads/case-brokerage-criminal-no-charge-client-message.png" target="_blank" rel="noopener" aria-label="불송치 결과를 전달받은 뒤 의뢰인이 전한 답변 원본 새 창에서 보기"><img src="/images/uploads/case-brokerage-criminal-no-charge-client-message.png" width="353" height="515" alt="불송치 결과를 전달받은 뒤 의뢰인이 전한 답변" loading="lazy" decoding="async"></a>
-  <figcaption><span>불송치 결과를 전달받은 뒤 의뢰인이 전한 답변입니다. 프로필과 이름 등 식별정보는 비식별 처리했습니다.</span><a href="/images/uploads/case-brokerage-criminal-no-charge-client-message.png" target="_blank" rel="noopener">원본 보기 ↗</a></figcaption>
-</figure>
+
 </section>
