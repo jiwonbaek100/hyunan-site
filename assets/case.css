@@ -127,3 +127,16 @@ a:focus-visible,button:focus-visible{outline:3px solid #447eab;outline-offset:5p
   .reading-layout.has-toc .decision-below { order:-2 }
   .reading-layout.has-toc:has(.decision-below) .article-toc { order:-1 }
 }
+
+/* Give the seal its own margin so the order remains legible. */
+.decision-below { margin-inline:auto }
+.decision-below .stamped-document { padding:16px 16px 0; background:#edf0f1; border:1px solid var(--line); text-align:right }
+.decision-below .stamped-document img { display:block; object-fit:contain; max-height:none; aspect-ratio:auto; border:1px solid #d4d9dc; background:white }
+.stamped-document .decision-stamp { position:relative; display:inline-block; left:auto; top:auto; translate:none; width:auto; min-width:40%; max-width:95%; margin:.22em .08em .31em; padding:.12em .32em; font-size:clamp(32px,9cqi,62px); text-align:center }
+.stamped-document .decision-stamp--long { font-size:clamp(22px,6cqi,42px) }
+.case-order { margin:1.1em 0 0 }
+.case-order img { display:block; width:100%; height:auto; border:1px solid var(--line) }
+.case-order figcaption { color:var(--muted); margin-top:.45em; font-size:13px }
+.case-materials { margin:2em 0; padding:1em 0; border-block:1px solid var(--line) }
+.case-materials summary { cursor:pointer; font-weight:600 }
+@media(max-width:600px){.decision-below .stamped-document{padding:8px 8px 0}}

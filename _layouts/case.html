@@ -80,7 +80,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="{{ '/assets/case.css' | relative_url }}{% if page.decision_stamp %}?v=case-outcomes-3{% endif %}">
+  <link rel="stylesheet" href="{{ '/assets/case.css' | relative_url }}{% if page.decision_stamp %}?v=case-documents-4{% endif %}">
   <link rel="stylesheet" href="{{ '/assets/intake.css' | relative_url }}">
 <link rel="stylesheet" href="/assets/firm-footer.css?v=20261123a">
 
@@ -93,7 +93,7 @@
     <article aria-labelledby="article-title">
       {% capture case_cover %}
 <figure class="cover{% if page.image_type == 'document' %} cover--document{% endif %}">
-              <a {% if page.decision_stamp %}class="stamped-decision" {% endif %}href="{{ page.image | relative_url }}" target="_blank" rel="noopener" aria-label="{{ page.image_alt | default: page.title | escape }} — 원본 크기로 보기 (새 창)"><img src="{{ page.decision_banner | default: page.image | relative_url }}" alt="{{ page.image_alt | default: page.title | escape }}"{% if page.decision_banner %} width="1050" height="460"{% elsif page.image_width %} width="{{ page.image_width }}" height="{{ page.image_height }}"{% endif %} loading="eager" fetchpriority="high">{% if page.decision_stamp %}<span class="decision-stamp{% if page.decision_stamp.size > 5 %} decision-stamp--long{% endif %}">{% if page.stamp_context %}<small>{{ page.stamp_context | escape }}</small>{% endif %}{{ page.decision_stamp | escape }}</span>{% endif %}</a>
+              <a {% if page.decision_stamp %}class="stamped-decision{% if page.image_type == 'document' %} stamped-document{% endif %}" {% endif %}href="{{ page.image | relative_url }}" target="_blank" rel="noopener" aria-label="{{ page.image_alt | default: page.title | escape }} — 원본 크기로 보기 (새 창)"><img src="{{ page.decision_banner | default: page.image | relative_url }}" alt="{{ page.image_alt | default: page.title | escape }}"{% if page.decision_banner %} width="1050" height="460"{% elsif page.image_width %} width="{{ page.image_width }}" height="{{ page.image_height }}"{% endif %} loading="eager" fetchpriority="high">{% if page.decision_stamp %}<span class="decision-stamp{% if page.decision_stamp.size > 5 %} decision-stamp--long{% endif %}">{% if page.stamp_context %}<small>{{ page.stamp_context | escape }}</small>{% endif %}{{ page.decision_stamp | escape }}</span>{% endif %}</a>
               {% if page.image_caption %}<figcaption>{{ page.image_caption }} · <a href="{{ page.image | relative_url }}" target="_blank" rel="noopener">{% if page.decision_banner or page.decision_stamp %}자료 크게 보기{% else %}크게 보기{% endif %} ↗</a></figcaption>{% endif %}
             </figure>
       {% endcapture %}
@@ -116,7 +116,7 @@
         <nav class="article-toc" aria-labelledby="toc-title"><h2 id="toc-title">이 글의 순서</h2><ol>{% for item in page.toc %}<li><a href="#{{ item.id }}">{{ item.title }}</a></li>{% endfor %}</ol></nav>
         {% endif %}
         <div class="article-body" id="article-content">
-          {% if page.decision_stamp %}<div class="decision-below">{{ case_cover }}</div>{% endif %}
+          {% if page.decision_stamp %}<div class="decision-below">{{ case_cover }}{% if page.order_image %}<figure class="case-order"><a href="{{ page.order_image | relative_url }}" target="_blank" rel="noopener"><img src="{{ page.order_image | relative_url }}" alt="{{ page.order_caption | escape }}" loading="lazy"></a><figcaption>{{ page.order_caption }}</figcaption></figure>{% endif %}</div>{% endif %}
           {{ content }}
           <aside class="notice" aria-label="사례 안내"><p>{{ page.notice | default: '※ 구체적인 결과는 개별 사건의 사실관계와 증거에 따라 달라질 수 있습니다. 이 글은 일반적인 법률정보이며 개별 사건에 대한 법률자문이 아닙니다.' }}</p></aside>
           <section class="cta" aria-label="사건 상담"><div><h2>내 사건도 검토가 필요하다면</h2><p>법률사무소 현안 · 성남·분당</p></div><button type="button" data-intake-open>사건 문의하기 →</button></section>
