@@ -17,8 +17,52 @@ title: 성공사례
 .visual .tag { left:.8rem; bottom:.6rem; padding:.18rem .55rem; color:#26394a }
 @media(max-width:1000px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.grid{grid-template-columns:minmax(0,1fr);gap:32px}}
+.filters { margin-top:24px }
+.filter:focus-visible { outline:3px solid #40677e; outline-offset:3px }
+.card[hidden], .filters[hidden] { display:none }
 </style><link rel="stylesheet" href="/assets/firm-footer.css?v=20261123a">
 <link rel="stylesheet" href="/assets/intake.css">
 {% include site-metrics.html %}
-</head><body><header class="header"><div class="wrap nav"><a class="logo" href="/"><img src="/images/hyeonan-logo.png" alt="현안 로고">법률사무소 현안</a><a class="home" href="/">홈으로 →</a></div></header><main><section class="hero"><div class="wrap"><p>Successful Cases</p><h1>성공사례</h1></div></section><section><div class="wrap"><div class="grid" id="postGrid">{% assign case_posts = site.posts | where: 'category', '성공사례' %}{% for post in case_posts %}<a class="card" href="{{ post.url }}" data-category="{{ post.category }}"><div class="visual{% if post.image_type == 'document' %} visual--document{% endif %}"><img src="{{ post.image }}" alt="{{ post.title | escape }}" loading="lazy">{% if post.decision_stamp %}<span class="case-outcome">{% if post.stamp_context %}<small>{{ post.stamp_context | escape }}</small>{% endif %}{{ post.decision_stamp | escape }}</span>{% endif %}<span class="tag">{{ post.practice }}</span></div><h2>{{ post.title }}</h2><p>{{ post.description }}</p><span class="date">{{ post.author }} · {{ post.date | date: '%Y.%m.%d' }}</span></a>{% endfor %}</div></div></section></main>{% include firm-footer.html %}{% include intake-modal.html %}<script src="/assets/intake.js?v=googleform-bar2" defer></script>  <script src="/assets/section-motion.js" defer></script>
+</head><body><header class="header"><div class="wrap nav"><a class="logo" href="/"><img src="/images/hyeonan-logo.png" alt="현안 로고">법률사무소 현안</a><a class="home" href="/">홈으로 →</a></div></header><main><section class="hero"><div class="wrap"><p>Successful Cases</p><h1>성공사례</h1>
+{% assign roles = "tenant:임차인,landlord:임대인,buyer:매수인,broker:공인중개사" | split: "," %}
+<div class="filters" role="group" aria-label="부동산 입장별 성공사례" hidden>
+  <button type="button" class="filter active" data-role="all" aria-pressed="true">전체</button>
+  {% for role in roles %}{% assign pair = role | split: ":" %}
+  <button type="button" class="filter" data-role="{{ pair[0] }}" aria-pressed="false">{{ pair[1] }}</button>
+  {% endfor %}
+</div></div></section><section><div class="wrap"><div class="grid" id="postGrid">{% assign case_posts = site.posts | where: 'category', '성공사례' %}{% for post in case_posts %}
+{% assign slug = post.url | split: "/" | last %}
+{% capture reference %}slug="{{ slug }}"{% endcapture %}
+{% assign matches = "" %}
+{% for role in roles %}
+  {% assign pair = role | split: ":" %}
+  {% capture guide_path %}property-guide/{{ pair[0] }}/index.html{% endcapture %}
+  {% assign guide = site.pages | where: "path", guide_path | first %}
+  {% if guide.content contains reference %}{% assign matches = matches | append: pair[0] | append: " " %}{% endif %}
+{% endfor %}
+<a data-guide-roles="{{ matches | strip }}" class="card" href="{{ post.url }}" data-category="{{ post.category }}"><div class="visual{% if post.image_type == 'document' %} visual--document{% endif %}"><img src="{{ post.image }}" alt="{{ post.title | escape }}" loading="lazy">{% if post.decision_stamp %}<span class="case-outcome">{% if post.stamp_context %}<small>{{ post.stamp_context | escape }}</small>{% endif %}{{ post.decision_stamp | escape }}</span>{% endif %}<span class="tag">{% for role in roles %}{% assign pair = role | split: ":" %}{% if matches contains pair[0] %}{{ pair[1] }} · {% endif %}{% endfor %}{{ post.practice }}</span></div><h2>{{ post.title }}</h2><p>{{ post.description }}</p><span class="date">{{ post.author }} · {{ post.date | date: '%Y.%m.%d' }}</span></a>{% endfor %}</div></div></section></main>
+<script>
+  const filters = document.querySelector('.filters');
+  const cards = Array.from(document.querySelectorAll('#postGrid .card'));
+  const buttons = Array.from(filters.querySelectorAll('button'));
+  function showRole() {
+    const role = location.hash.slice(1);
+    const selected = buttons.some(button => button.dataset.role === role) ? role : 'all';
+    for (const card of cards) {
+      card.hidden = selected !== 'all' && !card.dataset.guideRoles.split(' ').includes(selected);
+    }
+    for (const button of buttons) {
+      const active = button.dataset.role === selected;
+      button.classList.toggle('active', active);
+      button.setAttribute('aria-pressed', String(active));
+    }
+  }
+  filters.addEventListener('click', event => {
+    const button = event.target.closest('button');
+    if (button) location.hash = button.dataset.role;
+  });
+  window.addEventListener('hashchange', showRole);
+  showRole();
+  filters.hidden = false;
+</script>{% include firm-footer.html %}{% include intake-modal.html %}<script src="/assets/intake.js?v=googleform-bar2" defer></script>  <script src="/assets/section-motion.js" defer></script>
 </body></html>
