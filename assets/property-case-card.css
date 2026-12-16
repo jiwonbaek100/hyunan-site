@@ -1,7 +1,35 @@
-.property-case-card { display:grid; grid-template-columns:64px minmax(0,1fr) auto; gap:14px; align-items:center; margin:18px 0 8px; padding:12px 14px; border:1px solid #ccd4d9; border-radius:8px; background:#fff; color:#12283d; text-decoration:none; }
-.property-case-card img { display:block; width:64px; height:76px; object-fit:contain; background:#f4f5f5; }
-.property-case-card strong,.property-case-card small { display:block; overflow-wrap:anywhere; line-height:1.55; }
-.property-case-card strong { font-size:16px; }
-.property-case-card small { margin-top:3px; font-size:15px; color:#465964; }
-.property-case-card:hover,.property-case-card:focus-visible { border-color:#546e80; }
-@media(max-width:480px){ .property-case-card {grid-template-columns:46px minmax(0,1fr) auto;gap:9px;padding:10px;} .property-case-card img {width:46px;height:62px;} }
+.guide-article .property-case-card {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:1.25rem;
+  margin:1.35rem 0;
+  padding:1.25rem 1.5rem;
+  border:1px solid #bcccd3;
+  border-left:4px solid #295469;
+  border-radius:10px;
+  background:#eef4f6;
+  color:#163649;
+  text-decoration:none;
+}
+.case-card-copy { display:grid; gap:.35rem; min-width:0 }
+.case-card-label { color:#365f72; font-size:.875rem; font-weight:700 }
+.case-card-title { font-size:1.125rem; line-height:1.5; word-break:keep-all; overflow-wrap:anywhere }
+.case-card-result { color:#344f5e; font-size:1rem; line-height:1.55 }
+.case-card-action {
+  flex:none;
+  display:inline-flex;
+  align-items:center;
+  gap:.6rem;
+  padding:.45rem .85rem;
+  border-radius:6px;
+  background:#173c50;
+  color:white;
+  font-size:.95rem;
+  font-weight:700;
+}
+.guide-article .property-case-card:hover { border-color:#446c80; background:#e4eef2 }
+.guide-article .property-case-card:focus-visible { outline:3px solid #386d86; outline-offset:3px }
+@media(max-width:600px) {
+  .guide-article .property-case-card { align-items:flex-start; flex-direction:column; gap:.85rem; padding:1rem 1.15rem }
+}

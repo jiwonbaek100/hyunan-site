@@ -1,5 +1,8 @@
-<a class="property-case-card" href="/insights/{{ include.slug }}/">
-  <img src="{{ include.image }}" alt="" width="64" height="76" loading="lazy">
-  <span><strong>{{ include.title }}</strong><small>{{ include.result }}</small></span>
-  <span aria-hidden="true">↗</span>
+<a class="property-case-card" href="{% if include.slug %}/insights/{{ include.slug }}/{% else %}/insights/{% endif %}">
+  <span class="case-card-copy">
+    <span class="case-card-label">현안 성공사례</span>
+    <strong class="case-card-title">{{ include.title | escape }}</strong>
+    {% if include.result %}<span class="case-card-result">{{ include.result | escape }}</span>{% endif %}
+  </span>
+  <span class="case-card-action">{% if include.slug %}사례 보기{% else %}전체 보기{% endif %} <span aria-hidden="true">→</span></span>
 </a>
