@@ -87,7 +87,7 @@
   border-bottom:1px solid #d6dfe2; border-radius:0; background:#eaf0f1;
 }
 .hc-band .hc-page { aspect-ratio:4/3; container-type:inline-size }
-.hr-card .hr-preview { aspect-ratio:4/5 }
+.hr-card .hr-preview { aspect-ratio:4/5; border-bottom:0 }
 .hc-page img,.hr-card .hr-preview img {
   position:absolute; inset:12px; display:block; width:calc(100% - 24px); height:calc(100% - 24px);
   object-fit:contain; object-position:center; border-radius:0;
@@ -98,10 +98,8 @@
   padding:.18em .42em; border:3px solid currentColor; outline:1px solid currentColor;
   outline-offset:-6px; background:#fffaf3f2; transform:translate(-50%,-50%) rotate(-7deg);
 }
-.hc-card .hc-copy,.hr-card figcaption { flex:1; margin:0; padding:15px 18px 19px; color:#203644; text-align:left }
+.hc-card .hc-copy { flex:1; margin:0; padding:15px 18px 19px; color:#203644; text-align:left }
 .hc-card .hc-copy small { margin:0 0 5px; color:#526774 }
-.hr-card figcaption { font-size:16px; line-height:1.6; font-weight:600 }
-.hr-card figcaption a:hover,.hr-card figcaption a:focus-visible { text-decoration:underline }
 </style></head>
 <body>
   <header class="header" id="header"><div class="wrap nav"><a href="#top" class="logo"><img src="images/hyeonan-logo.png" alt="현안 로고">법률사무소 현안</a><nav class="navlinks"><a href="/property-guide/">내 상황별 부동산 안내</a><a href="/services/">업무분야</a><a href="/lawyers/">변호사 소개</a><a href="/insights/">성공사례</a><a href="/contact/" class="outline">상담 문의</a></nav><button class="menubtn" onclick="openMenu()">메뉴&nbsp; ☰</button></div></header>
@@ -147,11 +145,8 @@
 </div><a class="home-detail-link" href="/insights/">성공사례 전체보기</a></section>
 <section class="hr-band" aria-labelledby="hr-title"><h2 id="hr-title">현안을 선택한 분들의 이야기</h2><div class="hr-story"><p>변호사를 선임하기 전, 많은 분들이 이런 고민을 하십니다.<br>‘내 이야기를 잘 들어줄까? 맡긴 뒤에도 궁금한 게 생기면 변호사에게 편하게 물어볼 수 있을까?’</p><p>현안을 믿고 맡겨주신 분들이 그런 걱정까지 안고 기다리시지 않도록, 사건에 변화가 생기면 먼저 연락드립니다. <br>서면을 보내드릴 때는 빠진 이야기가 없는지 여쭙고, 결과가 나오면 앞으로 할 일까지 말씀드립니다.</p><p>그 과정에서 건네주신 “이제 발 뻗고 자도 되겠네요”라는 말. <br>저희가 오히려 감사한 순간입니다.</p></div><div class="hr-row" tabindex="0" aria-label="의뢰인 후기 목록">
 {% for item in public_cases %}{% for review in item.client_reviews %}
-<figure class="hr-card"><a class="hr-preview" href="{{ review.image | relative_url }}" aria-label="{{ review.caption | escape }} 크게 보기"><img loading="lazy" src="{{ review.image | relative_url }}" alt="{{ review.caption | escape }}"></a><figcaption><a href="{{ item.url | relative_url }}">{{ review.caption | escape }} →</a></figcaption></figure>
+<a class="hr-card" href="{{ item.url | relative_url }}" aria-label="{{ review.caption | escape }} · {{ item.title | escape }} 사례 읽기"><span class="hr-preview"><img loading="lazy" src="{{ review.image | relative_url }}" alt="{{ review.caption | escape }}"></span></a>
 {% endfor %}{% endfor %}
-{% assign archive_captions = '기소유예 소식을 듣고 보내주신 인사|처음 겪은 사건을 마치며 전한 감사 인사|판결문을 함께 확인한 뒤 보내주신 답장' | split: '|' %}{% assign archive_reviews = '4,5,7' | split: ',' %}{% for number in archive_reviews %}
-<figure class="hr-card"><a class="hr-preview" href="/images/story/message-{{ number }}.png" aria-label="{{ archive_captions[forloop.index0] }} 크게 보기"><img loading="lazy" src="/images/story/message-{{ number }}.png" alt="{{ archive_captions[forloop.index0] }}"></a><figcaption>{{ archive_captions[forloop.index0] }}</figcaption></figure>
-{% endfor %}
 </div><button type="button" id="hr-play">자동 넘김 멈춤</button></section>
 
     <section id="fees" class="home-fees" aria-labelledby="fees-title"><h2 id="fees-title">수임료 투명하게 공개드립니다.</h2><p>상담 전에 수임료부터 알고 싶으실 겁니다.<br>현안의 소송 착수금은 사건에 따라 다음 세 구간에서 시작합니다.</p><div class="fee-rates"><div class="fee-line"><h3>소송 착수금</h3><ul><li><b>330</b>만 원부터</li><li><b>550</b>만 원부터</li><li><b>880</b>만 원부터</li></ul></div><div class="fee-line"><h3>부동산 계약서 검토 비용</h3><ul><li><b>33</b>만 원부터</li><li><b>55</b>만 원부터</li><li><b>110</b>만 원부터</li></ul></div></div><p class="fee-question">다른 사무실에서 더 낮은 금액을 제안받으셨나요?</p><a class="home-detail-link" href="/fees/">수임료 자세히 알아보기</a><section class="consult-fee-note" aria-label="상담 비용 안내"><h3>상담 비용 안내</h3><dl><div><dt>20분 상담</dt><dd>33,000원</dd></div><div><dt>방문상담 1시간</dt><dd>110,000원</dd></div></dl></section></section>
