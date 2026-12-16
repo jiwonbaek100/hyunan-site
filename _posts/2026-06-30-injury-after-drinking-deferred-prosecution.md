@@ -1,4 +1,8 @@
 ---
+decision_stamp: "기소유예"
+layout: case
+image_type: document
+image_caption: "불기소이유통지서"
 title: "음주 후 상해 혐의, 피해자 2명 사건에서 기소유예"
 description: "술자리 이후 우발적인 충돌로 피해자 2명에 대한 상해 혐의를 받은 사회초년생을 조력해 합의와 양형자료를 준비하고 기소유예 처분을 받은 사례입니다."
 date: 2026-06-30

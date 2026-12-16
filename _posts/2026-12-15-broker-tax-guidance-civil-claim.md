@@ -1,4 +1,6 @@
 ---
+decision_stamp: "1심 청구기각"
+stamp_context: "중개사 상대 청구"
 layout: case
 title: "“세금 안내를 믿고 팔았다”며 중개사에게 2억 원 넘게 청구한 사건"
 description: "1심에서 중개사에 대한 손해배상청구가 전부 기각됐습니다."

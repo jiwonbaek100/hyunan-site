@@ -118,3 +118,12 @@ a:focus-visible,button:focus-visible{outline:3px solid #447eab;outline-offset:5p
   100% { opacity:1; transform:scale(1) rotate(-8deg) }
 }
 @media (prefers-reduced-motion:reduce) { .decision-stamp.is-imprinting { animation:none } }
+
+.decision-stamp--long { font-size:7.4cqi }
+.decision-stamp small { display:block; font-size:.48em; margin-bottom:.18em }
+@media(max-width:760px) {
+  .reading-layout.has-toc:has(.decision-below) { display:flex; flex-direction:column }
+  .reading-layout.has-toc:has(.decision-below) .article-body { display:contents }
+  .reading-layout.has-toc .decision-below { order:-2 }
+  .reading-layout.has-toc:has(.decision-below) .article-toc { order:-1 }
+}

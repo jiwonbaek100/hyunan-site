@@ -1,4 +1,8 @@
 ---
+decision_stamp: "파기환송"
+layout: case
+image_type: document
+image_caption: "임대차보증금 사건 관련 판결 주문 발췌"
 title: "공시송달로 확정된 임대차보증금 판결, 추완상고로 대법원 파기환송"
 description: "소송 사실을 알지 못한 채 임대차보증금 반환 판결이 확정된 의뢰인을 대리해 추완상고를 제기하고, 대법원에서 원심 파기환송을 이끌어낸 사례입니다."
 date: 2026-07-15
