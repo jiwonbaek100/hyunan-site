@@ -4,11 +4,16 @@ title: "밀린 월세가 보증금을 넘어섰는데도 임차인이 가게를 
 description: "보증금 500만 원에 밀린 월세가 544만 5천 원이었던 상가 명도 사건. 임대인을 대리해 점포 인도와 미납 관리비, 점포를 돌려줄 때까지의 월세 상당액을 전부 인정받았습니다."
 decision_stamp: "청구 전부 인용"
 date: 2026-05-10
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 category: 성공사례
 practice: 부동산
 author: 법률사무소 현안
-image: /images/office-meeting.jpg
+image: /images/uploads/commercial-lease-eviction-judgment.webp
+image_type: document
+image_alt: "당사자 정보를 가린 건물인도 판결문 첫 페이지"
+image_caption: "건물 인도와 미납 관리비 등의 지급을 명한 판결문"
+image_width: 1529
+image_height: 2160
 published: true
 ---
 
