@@ -35,15 +35,15 @@ client_reviews:
 <section class="case-materials" aria-label="사건 관련 자료">
 <figure class="evidence">
   <a class="evidence-link" href="/images/uploads/case-investment-fraud-opinion-role.png" target="_blank" rel="noopener" aria-label="다른 팀의 범행에 대한 인식 범위를 살핀 변호인의견서 일부 원본 새 창에서 보기"><img src="/images/uploads/case-investment-fraud-opinion-role.png" width="637" height="162" alt="다른 팀의 범행에 대한 인식 범위를 살핀 변호인의견서 일부" loading="lazy" decoding="async"></a>
-  <figcaption><span>법률사무소 현안 투자사기 변호인의견서</span><a href="/images/uploads/case-investment-fraud-opinion-role.png" target="_blank" rel="noopener">원본 보기 ↗</a></figcaption>
+  <figcaption><span>법률사무소 현안 투자사기 변호인의견서</span></figcaption>
 </figure>
 <figure class="evidence">
   <a class="evidence-link" href="/images/uploads/case-investment-fraud-opinion-surrender.png" target="_blank" rel="noopener" aria-label="자수와 수사 협조에 관한 변호인의견서 일부 원본 새 창에서 보기"><img src="/images/uploads/case-investment-fraud-opinion-surrender.png" width="637" height="237" alt="자수와 수사 협조에 관한 변호인의견서 일부" loading="lazy" decoding="async"></a>
-  <figcaption><span>변호인의견서 · 자수와 수사 협조</span><a href="/images/uploads/case-investment-fraud-opinion-surrender.png" target="_blank" rel="noopener">원본 보기 ↗</a></figcaption>
+  <figcaption><span>변호인의견서 · 자수와 수사 협조</span></figcaption>
 </figure>
 <figure class="evidence">
   <a class="evidence-link" href="/images/uploads/case-investment-fraud-opinion-recovery.png" target="_blank" rel="noopener" aria-label="피해 회복 경위를 정리한 변호인의견서 일부 원본 새 창에서 보기"><img src="/images/uploads/case-investment-fraud-opinion-recovery.png" width="632" height="130" alt="피해 회복 경위를 정리한 변호인의견서 일부" loading="lazy" decoding="async"></a>
-  <figcaption><span>변호인의견서 · 피해 회복</span><a href="/images/uploads/case-investment-fraud-opinion-recovery.png" target="_blank" rel="noopener">원본 보기 ↗</a></figcaption>
+  <figcaption><span>변호인의견서 · 피해 회복</span></figcaption>
 </figure>
 
 </section>

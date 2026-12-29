@@ -65,7 +65,6 @@ published: true
   <a class="evidence-link" href="/images/uploads/commercial-lease-restoration-deposit-receipt.webp" target="_blank" rel="noopener" aria-label="입금 확인 메시지 발췌 크게 보기">
     <img src="/images/uploads/commercial-lease-restoration-deposit-receipt.webp" width="254" height="52" alt="의뢰인이 2,400만 원 입금을 확인한 메시지" loading="lazy" decoding="async">
   </a>
-  <figcaption><span>의뢰인이 입금 직후 보내온 메시지 중 일부</span><a href="/images/uploads/commercial-lease-restoration-deposit-receipt.webp" target="_blank" rel="noopener">크게 보기 ↗</a></figcaption>
 </figure>
 
 [상가를 비우기 전 확인할 원상복구 범위와 인도 방법](/property-guide/tenant/#topic-3)

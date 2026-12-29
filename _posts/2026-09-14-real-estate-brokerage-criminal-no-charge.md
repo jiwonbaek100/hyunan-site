@@ -33,7 +33,7 @@ client_reviews:
 <section class="case-materials" aria-label="사건 관련 자료">
 <figure class="evidence">
   <a class="evidence-link" href="/images/uploads/case-brokerage-criminal-no-charge-opinion-excerpt.png" target="_blank" rel="noopener" aria-label="공인중개사의 확인·설명의무 범위와 형사책임 성립 여부를 검토한 변호인 의견서 일부 원본 새 창에서 보기"><img src="/images/uploads/case-brokerage-criminal-no-charge-opinion-excerpt.png" width="1095" height="690" alt="공인중개사의 확인·설명의무 범위와 형사책임 성립 여부를 검토한 변호인 의견서 일부" loading="lazy" decoding="async"></a>
-  <figcaption><span>공인중개사의 확인·설명의무 범위와 형사책임 성립 여부를 검토한 변호인 의견서 일부입니다. 사건 관련 식별정보와 사무실 정보는 제외했습니다.</span><a href="/images/uploads/case-brokerage-criminal-no-charge-opinion-excerpt.png" target="_blank" rel="noopener">원본 보기 ↗</a></figcaption>
+  <figcaption><span>공인중개사의 확인·설명의무 범위와 형사책임 성립 여부를 검토한 변호인 의견서 일부입니다. 사건 관련 식별정보와 사무실 정보는 제외했습니다.</span></figcaption>
 </figure>
 
 </section>

@@ -29,9 +29,7 @@ layout: null
 .journey-checkpoint{position:relative;display:grid;place-items:center;width:96px;height:96px;flex:0 0 96px;margin:0 auto 14px;border-radius:50%;background:#fff;border:3px solid #b7c9d2;box-shadow:0 0 0 7px rgba(255,255,255,.78),0 8px 22px rgba(18,40,61,.11);transition:background .2s,border-color .2s,transform .2s}
 .journey-icon{font-size:41px;line-height:1}
 .journey-number{position:absolute;top:-8px;left:-3px;display:grid;place-items:center;width:29px;height:29px;background:var(--map-navy);color:#fff;border:3px solid #f4f7f8;border-radius:50%;font-size:14px;font-weight:700;line-height:1;box-shadow:0 0 0 1px #9bb0bd}
-.journey-toggle{position:absolute;bottom:-4px;right:-3px;width:25px;height:25px;display:grid;place-items:center;line-height:1;background:white;border:1px solid #afc1ca;border-radius:50%;color:#12283d;font-weight:700;font-size:17px;box-shadow:0 1px 5px rgba(18,40,61,.08)}
 .journey-stage:hover .journey-checkpoint,.journey-stage:focus-visible .journey-checkpoint{border-color:#365c73;transform:translateY(-3px);background:#e6eef2}
-.journey-stage:hover .journey-toggle,.journey-stage:focus-visible .journey-toggle{background:var(--map-navy);color:#fff;border-color:var(--map-navy)}
 .journey-title{color:var(--map-navy);font-size:17px;font-weight:750;letter-spacing:-.04em;line-height:1.45;white-space:normal}
 .journey-short{font-size:13px;color:#4d5f6c;line-height:1.5;margin-top:5px;max-width:170px}
 .journey-note{font-size:12px;color:#65747c;line-height:1.55;margin:7px auto 0;max-width:170px}
@@ -85,7 +83,6 @@ layout: null
  .journey-title,.journey-destination .journey-title{font-size:16px}
  .journey-short{font-size:13px}
  .journey-number{width:25px;height:25px;font-size:12px}
- .journey-toggle{height:22px;width:22px;font-size:15px}
  .journey-finish p{font-size:15px}
  .journey-mobile-break{display:block}
 }
@@ -110,28 +107,28 @@ layout: null
     <ol class="journey-route">
       <li class="journey-stop" id="eviction-stage-1">
   <a class="journey-stage" href="#eviction-description-1">
-    <span class="journey-checkpoint"><span class="journey-number">1</span><span class="journey-icon" aria-hidden="true">📄</span><span class="journey-toggle" aria-hidden="true">↓</span></span>
+    <span class="journey-checkpoint"><span class="journey-number">1</span><span class="journey-icon" aria-hidden="true">📄</span></span>
     <span class="journey-title">계약 종료 및 통지</span>
     <span class="journey-short">계약 종료 사유 확인 및 해지 통지</span>
   </a>
 </li>
 <li class="journey-stop" id="eviction-stage-2">
   <a class="journey-stage" href="#eviction-description-2">
-    <span class="journey-checkpoint"><span class="journey-number">2</span><span class="journey-icon" aria-hidden="true">🔒</span><span class="journey-toggle" aria-hidden="true">↓</span></span>
+    <span class="journey-checkpoint"><span class="journey-number">2</span><span class="journey-icon" aria-hidden="true">🔒</span></span>
     <span class="journey-title">점유이전금지가처분</span>
     <span class="journey-short">소송 중 점유자 변경에 대비</span>
   </a>
 </li>
 <li class="journey-stop" id="eviction-stage-3">
   <a class="journey-stage" href="#eviction-description-3">
-    <span class="journey-checkpoint"><span class="journey-number">3</span><span class="journey-icon" aria-hidden="true">⚖️</span><span class="journey-toggle" aria-hidden="true">↓</span></span>
+    <span class="journey-checkpoint"><span class="journey-number">3</span><span class="journey-icon" aria-hidden="true">⚖️</span></span>
     <span class="journey-title">명도소송</span>
     <span class="journey-short">건물 인도 및 미납 차임 등 청구</span>
   </a>
 </li>
 <li class="journey-stop" id="eviction-stage-4">
   <a class="journey-stage" href="#eviction-description-4">
-    <span class="journey-checkpoint"><span class="journey-number">4</span><span class="journey-icon" aria-hidden="true">🔑</span><span class="journey-toggle" aria-hidden="true">↓</span></span>
+    <span class="journey-checkpoint"><span class="journey-number">4</span><span class="journey-icon" aria-hidden="true">🔑</span></span>
     <span class="journey-title">강제집행</span>
     <span class="journey-short">판결 이후에도 인도하지 않는 경우 집행</span><span class="journey-note">자진인도가 가능하다면 강제집행 없이 마무리할 수 있습니다.</span>
   </a>
